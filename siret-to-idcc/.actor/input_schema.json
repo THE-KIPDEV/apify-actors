@@ -1,0 +1,13 @@
+{
+  "title": "SIRET to IDCC input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sirets": {
+      "title": "SIRET numbers", "type": "array", "editor": "stringList",
+      "description": "14-digit SIRET numbers (spaces ignored). Up to 10,000 per run.",
+      "prefill": ["55203253400646"]
+    }
+  },
+  "required": ["sirets"]
+}

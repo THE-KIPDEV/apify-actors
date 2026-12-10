@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "eu-public-holidays-working-days",
+  "title": "EU Public Holidays & Working Days Calculator",
+  "description": "Public holidays for all 27 EU countries (incl. Alsace-Moselle and French overseas), business days between two dates, add N working days, check if a date is a working day. Any year 1900-2099.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

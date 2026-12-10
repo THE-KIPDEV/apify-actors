@@ -1,0 +1,30 @@
+{
+  "title": "EU holidays & working days input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "mode": {
+      "title": "What to compute", "type": "string", "editor": "select", "default": "holidays",
+      "enum": ["holidays", "workingDays", "addWorkingDays", "checkDates"],
+      "enumTitles": ["List public holidays", "Count working days between two dates", "Add N working days to a date", "Check specific dates"],
+      "description": "holidays = one result per holiday; workingDays / addWorkingDays = one result per country; checkDates = one result per country and date."
+    },
+    "countries": {
+      "title": "Countries (ISO codes)", "type": "array", "editor": "stringList", "prefill": ["FR", "DE", "ES"],
+      "description": "Any of the 27 EU member states: AT BE BG CY CZ DE DK EE ES FI FR GR HR HU IE IT LT LU LV MT NL PL PT RO SE SI SK."
+    },
+    "years": { "title": "Years (holidays mode)", "type": "array", "editor": "json", "prefill": [2027], "description": "Years between 1900 and 2099." },
+    "startDate": { "title": "Start date (YYYY-MM-DD)", "type": "string", "editor": "textfield", "description": "For workingDays and addWorkingDays." },
+    "endDate": { "title": "End date (YYYY-MM-DD)", "type": "string", "editor": "textfield", "description": "For workingDays (inclusive)." },
+    "days": { "title": "Working days to add (negative to subtract)", "type": "integer", "description": "For addWorkingDays." },
+    "dates": { "title": "Dates to check (YYYY-MM-DD)", "type": "array", "editor": "stringList", "description": "For checkDates." },
+    "includeSaturdays": { "title": "Count Saturdays (French jours ouvrables)", "type": "boolean", "default": false, "description": "Mon-Sat instead of Mon-Fri." },
+    "frenchZone": {
+      "title": "French zone (France only)", "type": "string", "editor": "select",
+      "enum": ["alsace-moselle", "971", "972", "973", "974", "976"],
+      "enumTitles": ["Alsace-Moselle", "Guadeloupe", "Martinique", "Guyane", "La Réunion", "Mayotte"],
+      "description": "Adds regional holidays (Good Friday, St Stephen, abolition of slavery days)."
+    }
+  },
+  "required": ["mode", "countries"]
+}

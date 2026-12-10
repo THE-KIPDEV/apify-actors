@@ -1,0 +1,27 @@
+{
+  "title": "SIRET / VAT validator input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "identifiers": {
+      "title": "Identifiers",
+      "type": "array",
+      "description": "SIREN (9 digits), SIRET (14 digits) or EU VAT numbers (e.g. FR17884120890, DE123456789). Spaces and dots are ignored.",
+      "editor": "stringList",
+      "prefill": ["884120890", "FR17884120890", "IE6388047V"]
+    },
+    "companyLookup": {
+      "title": "Fetch official company record (France)",
+      "type": "boolean",
+      "description": "Adds name, status, NAF code, legal form and head office from the French government register.",
+      "default": true
+    },
+    "viesCheck": {
+      "title": "Live VIES check (EU VAT)",
+      "type": "boolean",
+      "description": "Asks the European Commission VIES service whether the VAT number is active.",
+      "default": true
+    }
+  },
+  "required": ["identifiers"]
+}

@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "french-siret-eu-vat-validator",
+  "title": "French SIREN/SIRET & EU VAT Number Validator",
+  "description": "Validate French SIREN/SIRET and EU-27 VAT numbers in bulk: checksum, derived VAT number, live VIES check and official company record (name, status, NAF, legal form, head office).",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "storages": { "dataset": "./dataset_schema.json" }
+}

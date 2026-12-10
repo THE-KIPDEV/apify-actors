@@ -1,0 +1,11 @@
+{
+  "actorSpecification": 1,
+  "name": "siret-to-idcc-collective-agreement",
+  "title": "SIRET to Collective Agreement (IDCC) — France",
+  "description": "Find the French collective agreement(s) (convention collective, IDCC code) declared in DSN for any SIRET, in bulk. 2.4 M establishments, official Ministry of Labour data refreshed monthly.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md"
+}

@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "views": {
+    "overview": {
+      "title": "Overview",
+      "transformation": { "fields": ["input", "type", "valid", "error", "siren", "siret", "vatNumber", "country", "company"] },
+      "display": { "component": "table", "properties": {
+        "input": { "label": "Input" }, "type": { "label": "Type" }, "valid": { "label": "Valid", "format": "boolean" },
+        "error": { "label": "Error" }, "siren": { "label": "SIREN" }, "siret": { "label": "SIRET" },
+        "vatNumber": { "label": "VAT number" }, "country": { "label": "Country" }, "company": { "label": "Company", "format": "object" } } }
+    }
+  }
+}
