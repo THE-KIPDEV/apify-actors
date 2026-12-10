@@ -7,5 +7,6 @@
   "buildTag": "latest",
   "input": "./input_schema.json",
   "dockerfile": "../Dockerfile",
-  "readme": "../README.md"
+  "readme": "../README.md",
+  "output": "./output_schema.json"
 }
