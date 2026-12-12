@@ -1,0 +1,13 @@
+{
+  "title": "IBAN validator input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "ibans": {
+      "title": "IBANs", "type": "array", "editor": "stringList",
+      "description": "IBANs to validate (spaces ignored). Up to 10,000 per run.",
+      "prefill": ["FR7630006000011234567890189", "DE89370400440532013000"]
+    }
+  },
+  "required": ["ibans"]
+}

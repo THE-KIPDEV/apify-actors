@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "idcc-collective-agreement-lookup-france",
+  "title": "IDCC Collective Agreement Lookup — France",
+  "description": "Get the official title, workforce covered and Légifrance link of French collective agreements (conventions collectives) from IDCC codes in bulk, or search them by keywords.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "iban-validator-french-rib",
+  "title": "IBAN Validator (bulk) + French RIB Breakdown",
+  "description": "Validate IBANs in bulk for every IBAN country (ISO 13616 mod-97 checksum, country length), EU/SEPA flag, and French RIB breakdown (bank code, branch code, account number, RIB key check).",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}

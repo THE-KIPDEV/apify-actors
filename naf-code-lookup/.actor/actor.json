@@ -1,0 +1,12 @@
+{
+  "actorSpecification": 1,
+  "name": "naf-ape-code-lookup-france",
+  "title": "NAF / APE Code Lookup — France (INSEE NAF rev. 2)",
+  "description": "Decode French NAF/APE activity codes in bulk (label, class, group, division, section) or search the INSEE NAF rev. 2 nomenclature by keywords. Official INSEE data.",
+  "version": "1.0",
+  "buildTag": "latest",
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "output": "./output_schema.json"
+}
